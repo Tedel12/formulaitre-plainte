@@ -1,0 +1,170 @@
+/* style.css */
+
+/* ------------------ RESET ------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ------------------ GLOBAL ------------------ */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.container {
+  background: #fff;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 700px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+  padding: 30px 40px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Logo */
+
+
+/* Step header */
+.step-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.step {
+  flex: 1;
+  height: 6px;
+  background: #e0e0e0;
+  margin: 0 4px;
+  border-radius: 5px;
+}
+
+.step.active {
+  background: #007bff;
+}
+
+/* ------------------ FORM ------------------ */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+h2 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+label {
+  margin-top: 10px;
+  color: #333;
+  font-weight: 500;
+}
+
+input, select, textarea {
+  margin-top: 5px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+/* ------------------ BUTTONS ------------------ */
+.btn-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-weight: bold;
+  background-color: #cc8400;
+}
+
+button.next {
+  background: #007bff;
+}
+
+button.next:hover {
+  background: #0056b3;
+}
+
+button.prev {
+  background: #28a745;
+}
+
+button.prev:hover {
+  background: #1e7e34;
+}
+
+button.submit {
+  background: #ffa500;
+}
+
+button.submit:hover {
+  background: #cc8400;
+}
+
+/* ------------------ ANIMATIONS ------------------ */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ------------------ CONTACT PAGE ------------------ */
+.contact-info {
+  text-align: center;
+  color: #333;
+}
+
+.contact-info h3 {
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.contact-info p {
+  margin-bottom: 8px;
+}
+
+/* ------------------ RESPONSIVE ------------------ */
+@media (max-width: 600px) {
+  .container {
+    padding: 20px;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .btn-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
